@@ -1815,8 +1815,8 @@ const gods = [
         ]
     },
     {
-        id: "ಜಗದ್ಗುರು ಶ್ರೀ ಶಂಕರಾಚಾರ್ಯ",
-        name: "ಜಗದ್ಗುರು ಶ್ರೀ ಶಂಕರಾಚಾರ್ಯ",
+        id: "ಗುರುಪರಂಪರೆ",
+        name: "ಗುರುಪರಂಪರೆ",
         image: "images/shankaracharya.jpg",
         shlokas: [
             {
