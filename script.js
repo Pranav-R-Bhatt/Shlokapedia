@@ -95,7 +95,7 @@ const gods = [
             },
             {
                 id: "ಶ್ರೀಗಣಾಧಿಪಪಂಚರತ್ನಂ",
-                name: "ಶ್ರೀಗಣಾಧಿಪಪಂಚರತ್ನಂ",
+                name: "ಶ್ರೀ ಗಣಾಧಿಪಪಂಚರತ್ನಂ",
                 text: `ಸರಾಗಲೋಕದುರ್ಲಭಂ ವಿರಾಗಿಲೋಕಪೂಜಿತಂ
 ಸುರಾಸುರೈರ್ನಮಸ್ಕೃತಂ ಜರಾಪಮೃತ್ಯುನಾಶಕಂ ।
 ಗಿರಾ ಗುರುಂ ಶ್ರಿಯಾ ಹರಿಂ ಜಯಂತಿ ಯತ್ಪದಾರ್ಚಕಾ:   
@@ -2024,7 +2024,7 @@ function showHome() {
     currentShloka = null;
 
     app.innerHTML = `
-        <h1>Welcome to Shlokapedia - a Shloka Library</h1>
+        <h1>Welcome to SRS Shlokapedia - a Shloka Library</h1>
         <p class="subtitle">
             Select a God to Explore their Sacred Shlokas.
         </p>
